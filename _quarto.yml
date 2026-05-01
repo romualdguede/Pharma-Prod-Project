@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Pharma-Prod-Project"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Accueil
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-fold: true
+  pdf:
+    documentclass: report
+    toc: true

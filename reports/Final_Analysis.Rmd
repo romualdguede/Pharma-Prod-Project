@@ -1,0 +1,38 @@
+---
+  title: "How pharmaceutical innovation shapes global health convergence: Evidence from 83 countries using 3SLS"
+subtitle: "Pharmaceutical Innovation and Global Health Convergence (1996–2023)"
+author: "Romuald GUEDE"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+  toc: true
+toc_float: true
+theme: flatly
+code_folding: hide
+pdf_document:
+  toc: true
+number_sections: true
+---
+
+# Abstract
+This study explores how pharmaceutical innovation and preventive technologies contribute to global health equity, examining their influence on life expectancy and the budgetary efficiency of health systems across 83 countries from 1996 to 2023.
+
+#Methods
+We employ 3SLS to handle endogeneity and K-means clustering to map efficiency trajectories.
+
+# Key Empirical Findings
+- **Innovation Impact**: Statistically significant positive effect on life expectancy ($p < 0.01$).
+- **Convergence**: Emerging economies benefit from a 1.5x greater innovation elasticity.
+
+# Comparative Trajectories
+  ```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE, warning = FALSE, message = FALSE,
+  fig.align = "center", dpi = 300
+)
+library(tidyverse)
+library(knitr)
+library(kableExtra)
+  ```
+# Conclusion
+Pharmaceutical innovation is not merely a technological achievement but a pivotal driver of global health convergence. Our findings underscore a clear policy priority: strategic reallocation of resources toward preventive care and digital health technologies is essential to accelerate human development while safeguarding the long-term financial sustainability of health systems in both the Global South and the Global North.

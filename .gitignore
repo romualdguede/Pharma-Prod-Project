@@ -1,0 +1,18 @@
+# Fichiers temporaires et de session
+.quarto/
+.RData
+.Rhistory
+.Rproj.user
+.RDataTmp
+
+# Dossiers de résultats et données volumineuses
+outputs/
+Others/
+docs/
+data/
+
+# Scripts privés (RG Data & Finance)
+01_Setup&data-acquisition.R
+02_Cleaning&merging.R
+06_Interactive_Dashboard.R
+MASTER-Orchestrator.R

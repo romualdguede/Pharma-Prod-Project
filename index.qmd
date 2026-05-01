@@ -1,0 +1,23 @@
+---
+title: "Global Health Efficiency Trajectories"
+subtitle: "Transition from RMarkdown to Quarto"
+author: "Romuald Guédé, PhD"
+date: last-modified
+---
+## Abstract  
+his study explores how pharmaceutical innovation and preventive technologies contribute to global health equity, examining their influence on life expectancy and the budgetary efficiency of health systems across 83 countries from 1996 to 2023.
+
+### Core Objectives
+1. **Address Endogeneity**: Using 3SLS across 83 countries.
+2. **Trace Efficiency**: Applying K-means to identify health system clusters.
+3. **Policy Convergence**: Proposing digital and preventive health strategies.
+
+## Executive Summary
+  This project analyzes the relationship between health expenditure, innovation, and life expectancy.
+
+## Econometric Evidence
+```{r}
+#| echo: false
+#| message: false
+library(stargazer)
+stargazer(read.html("outputs/Results_OLS_vs_2SLS.html"), type="text")
